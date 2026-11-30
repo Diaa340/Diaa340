@@ -21,7 +21,7 @@
 
 I build machine learning that reads the planet, from **orbit** down to the **street**: latent world models and decision models for Earth observation, and urban AI for heat, shade and tree biodiversity.
 
-- 🔭 Researcher at **[MBZUAI](https://mbzuai.ac.ae)**, Abu Dhabi
+- 🔭 PhD Researcher at **[MBZUAI](https://mbzuai.ac.ae)**, Abu Dhabi
 - 🏛️ Previously Research Fellow & Project Manager at the **[MIT Senseable City Lab](https://senseable.mit.edu)** · Senseable City Dubai
 - 🎓 BSc Computer Engineering & MSc Machine Learning, **American University of Sharjah**, where I was also a research assistant
 
